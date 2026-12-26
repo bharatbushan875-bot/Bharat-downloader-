@@ -68,8 +68,8 @@ fun BharatDownloaderApp() {
                 TopAppBar(
                     title = {
                         Column {
-                            Text("BHARAT DOWNLOADER", fontWeight = FontWeight.ExtraBold, fontSize = 19.sp)
-                            Text("Your online media library", fontSize = 11.sp)
+                            Text("BBB", fontWeight = FontWeight.ExtraBold, fontSize = 19.sp)
+                            Text("Video, music & movie downloads", fontSize = 11.sp)
                         }
                     },
                     colors = TopAppBarDefaults.topAppBarColors(
