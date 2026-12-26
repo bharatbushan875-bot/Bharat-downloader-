@@ -12,11 +12,13 @@ An Android Studio starter project for an online media-library app.
 ## Important
 The catalogue currently contains **demo sample media only**. Before publishing, replace the sample entries in `MainActivity.kt` with a catalogue/API containing media that you own or are licensed to distribute. Do not add unauthorized movie, music, or video sources.
 
-## Build APK
-1. Install Android Studio (current stable) on a computer.
-2. Open this project folder in Android Studio.
-3. Allow Gradle sync to finish.
-4. Select **Build > Build Bundle(s) / APK(s) > Build APK(s)**.
-5. Android Studio will show the generated APK location.
+## Build APK with GitHub Actions
+The `Android Build Debug APK` workflow runs on pushes to `main` or `master`, and can also be started manually from the repository's **Actions** tab with **Run workflow**. After a successful run, download the `BharatDownloader-debug-apk` artifact from that run to get the debug APK.
+
+## Build APK locally
+1. Open this project in Android Studio.
+2. Allow Gradle sync to finish.
+3. Select **Build > Build Bundle(s) / APK(s) > Build APK(s)**.
+4. Android Studio will show the generated APK location.
 
 This is source code, not a prebuilt APK. A hosted online catalogue requires a server/API and authorized media URLs.
